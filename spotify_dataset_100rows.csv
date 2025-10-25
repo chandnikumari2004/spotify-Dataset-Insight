@@ -1,0 +1,101 @@
+track_name,artist_name,album_name,release_year,genre,popularity,danceability,energy,valence,tempo,duration_ms
+Song 1,Ed Sheeran,Album 8,2002,Alternative,31,0.88,0.57,0.41,99.1,138300
+Song 2,Taylor Swift,Album 24,2023,Hip-Hop,44,0.51,0.77,0.42,157.04,192416
+Song 3,The Weeknd,Album 18,2015,Pop,39,0.45,0.86,0.68,134.88,228774
+Song 4,Ariana Grande,Album 18,2002,Pop,49,0.85,0.81,0.9,158.43,209096
+Song 5,Ariana Grande,Album 9,2024,Hip-Hop,99,0.72,0.89,0.64,91.76,253100
+Song 6,Drake,Album 24,2017,Electronic,34,0.53,0.94,0.61,82.63,190037
+Song 7,Ed Sheeran,Album 19,2024,Rock,77,0.61,0.99,0.35,94.73,120672
+Song 8,Coldplay,Album 14,2004,Dance,100,0.77,0.67,0.39,86.39,194144
+Song 9,Ed Sheeran,Album 29,2004,Alternative,48,0.66,0.93,0.53,99.22,198264
+Song 10,Imagine Dragons,Album 19,2021,Alternative,85,0.86,0.71,0.64,85.65,273862
+Song 11,Billie Eilish,Album 13,2015,Electronic,46,0.97,0.76,0.39,76.56,272023
+Song 12,Taylor Swift,Album 12,2017,Dance,35,0.82,0.36,0.58,157.19,292999
+Song 13,Taylor Swift,Album 8,2005,Pop,69,0.76,0.6,0.77,135.45,248356
+Song 14,Ed Sheeran,Album 5,2008,Rock,76,0.5,0.91,0.56,160.67,158953
+Song 15,Ariana Grande,Album 17,2016,Dance,35,0.76,0.43,0.21,171.33,237059
+Song 16,Ariana Grande,Album 16,2019,Pop,75,0.73,0.48,0.44,118.31,261185
+Song 17,Coldplay,Album 3,2013,Dance,56,0.37,0.53,0.52,121.56,246967
+Song 18,Imagine Dragons,Album 25,2006,R&B,61,0.97,0.62,0.39,103.45,210472
+Song 19,Taylor Swift,Album 2,2017,Alternative,43,0.46,0.54,0.73,114.28,207147
+Song 20,Coldplay,Album 28,2024,R&B,75,0.52,0.92,0.5,99.95,264681
+Song 21,Ariana Grande,Album 4,2023,Dance,82,0.86,0.49,0.64,129.4,262456
+Song 22,Coldplay,Album 5,2022,Alternative,49,0.4,0.97,0.48,118.15,218883
+Song 23,Billie Eilish,Album 21,2006,Rock,60,0.33,0.6,1.0,135.78,239365
+Song 24,Ariana Grande,Album 6,2022,Electronic,50,0.99,0.88,0.64,167.84,204352
+Song 25,BTS,Album 26,2009,R&B,52,0.73,0.63,0.48,150.8,169454
+Song 26,Imagine Dragons,Album 22,2012,Electronic,82,0.84,0.82,0.56,136.41,182601
+Song 27,The Weeknd,Album 14,2021,Pop,33,0.62,0.34,0.45,72.85,269893
+Song 28,Taylor Swift,Album 20,2020,Pop,52,0.92,0.97,0.38,95.18,220393
+Song 29,Drake,Album 3,2011,Indie,72,0.7,0.46,0.78,144.17,181226
+Song 30,Billie Eilish,Album 13,2014,Pop,82,0.8,0.35,0.45,164.66,227682
+Song 31,Dua Lipa,Album 13,2016,Pop,61,0.57,0.97,0.79,134.58,131441
+Song 32,The Weeknd,Album 20,2014,Alternative,64,0.58,0.33,0.96,72.28,203408
+Song 33,Drake,Album 15,2003,Rock,50,0.4,0.32,0.75,154.12,243987
+Song 34,Ariana Grande,Album 17,2007,Pop,43,0.78,0.47,0.35,160.36,219937
+Song 35,Dua Lipa,Album 9,2007,Hip-Hop,78,0.92,0.89,0.79,133.39,221208
+Song 36,Ed Sheeran,Album 18,2002,Rock,34,0.9,0.73,0.42,153.94,293982
+Song 37,Ed Sheeran,Album 28,2010,Hip-Hop,90,0.92,0.47,0.67,89.27,290922
+Song 38,Billie Eilish,Album 1,2000,Hip-Hop,58,0.84,0.63,0.81,127.09,159873
+Song 39,Ed Sheeran,Album 22,2018,Electronic,55,0.45,0.38,0.68,118.65,249847
+Song 40,Dua Lipa,Album 24,2017,Dance,88,0.86,0.96,0.98,100.6,129704
+Song 41,Dua Lipa,Album 4,2007,Hip-Hop,74,0.79,0.63,0.87,179.66,153094
+Song 42,Imagine Dragons,Album 22,2018,Electronic,69,0.63,0.48,0.44,117.95,251672
+Song 43,The Weeknd,Album 29,2007,Pop,59,0.69,0.56,0.49,159.57,274712
+Song 44,Taylor Swift,Album 18,2000,Hip-Hop,58,0.94,0.72,0.44,176.6,207030
+Song 45,BTS,Album 25,2002,Dance,33,0.38,0.97,0.77,121.7,146309
+Song 46,Coldplay,Album 9,2022,Indie,54,0.39,0.8,0.3,114.92,235423
+Song 47,Ed Sheeran,Album 25,2020,R&B,81,0.63,0.84,0.24,105.32,146138
+Song 48,Billie Eilish,Album 21,2001,Electronic,72,0.67,0.41,0.24,81.51,257874
+Song 49,Ed Sheeran,Album 11,2007,Indie,65,0.69,0.52,0.43,87.69,239780
+Song 50,Coldplay,Album 4,2002,Electronic,38,0.52,0.71,0.96,115.28,124023
+Song 51,The Weeknd,Album 10,2001,R&B,65,0.83,0.95,0.71,124.5,157789
+Song 52,Imagine Dragons,Album 14,2010,Dance,74,0.61,0.7,0.8,142.88,227473
+Song 53,Dua Lipa,Album 6,2002,Rock,95,0.87,0.94,0.28,114.05,291646
+Song 54,Imagine Dragons,Album 15,2016,R&B,81,0.92,0.56,0.21,153.65,160464
+Song 55,Ariana Grande,Album 1,2007,Alternative,98,0.6,0.96,0.43,74.04,139615
+Song 56,Ed Sheeran,Album 24,2008,Indie,72,0.93,0.44,0.58,79.69,243074
+Song 57,Taylor Swift,Album 29,2021,Hip-Hop,33,0.61,0.71,0.47,97.76,189474
+Song 58,Ariana Grande,Album 24,2015,Pop,44,0.41,0.88,0.97,82.75,208751
+Song 59,The Weeknd,Album 9,2006,Alternative,63,0.9,0.47,0.4,154.98,283383
+Song 60,Ed Sheeran,Album 17,2017,Hip-Hop,52,0.62,0.79,0.89,165.14,224197
+Song 61,Ariana Grande,Album 25,2004,Hip-Hop,63,0.83,0.51,0.29,160.74,290350
+Song 62,Ed Sheeran,Album 6,2023,Electronic,34,0.89,0.78,0.25,70.13,141054
+Song 63,Billie Eilish,Album 17,2018,R&B,43,0.49,0.86,0.59,165.63,206131
+Song 64,The Weeknd,Album 30,2018,Rock,85,0.84,0.86,0.66,120.82,296778
+Song 65,BTS,Album 4,2015,Indie,74,0.64,0.7,0.75,75.96,259885
+Song 66,Dua Lipa,Album 28,2007,Hip-Hop,70,0.47,0.33,0.32,127.03,219617
+Song 67,Drake,Album 21,2015,Electronic,85,0.61,0.67,0.85,138.49,203010
+Song 68,Dua Lipa,Album 10,2013,Indie,95,0.8,0.76,0.96,124.83,284311
+Song 69,Dua Lipa,Album 27,2006,R&B,44,0.46,0.35,0.27,118.62,247912
+Song 70,Ariana Grande,Album 21,2003,Rock,79,0.54,0.75,0.4,75.68,261824
+Song 71,The Weeknd,Album 17,2003,Alternative,54,0.93,0.31,0.65,99.38,129410
+Song 72,Ed Sheeran,Album 20,2021,R&B,62,0.36,0.59,0.53,84.41,281863
+Song 73,Imagine Dragons,Album 7,2013,Pop,35,0.41,0.64,0.68,101.68,137936
+Song 74,Drake,Album 5,2011,R&B,85,0.57,0.6,0.69,166.89,181543
+Song 75,Coldplay,Album 12,2013,Hip-Hop,30,0.41,0.55,0.82,123.32,285455
+Song 76,Ariana Grande,Album 25,2013,Rock,96,0.45,0.92,0.5,73.18,299411
+Song 77,Drake,Album 6,2014,R&B,98,0.59,0.62,0.93,139.3,195334
+Song 78,BTS,Album 18,2023,Hip-Hop,55,0.53,0.41,0.44,157.92,179634
+Song 79,Billie Eilish,Album 25,2001,Hip-Hop,76,0.63,0.42,0.67,148.08,143692
+Song 80,The Weeknd,Album 30,2021,Rock,85,0.34,0.67,0.54,104.18,233763
+Song 81,Coldplay,Album 17,2020,R&B,38,0.88,0.76,0.65,71.5,145806
+Song 82,Ariana Grande,Album 30,2020,R&B,72,0.57,0.73,0.25,114.88,286133
+Song 83,Dua Lipa,Album 1,2003,Electronic,70,0.84,0.94,0.97,94.72,146347
+Song 84,Taylor Swift,Album 20,2001,Indie,45,0.96,0.84,0.28,162.55,236307
+Song 85,Ariana Grande,Album 11,2012,Electronic,68,0.31,0.63,0.81,82.48,163611
+Song 86,Taylor Swift,Album 16,2023,R&B,94,0.92,0.88,0.7,174.18,198503
+Song 87,Dua Lipa,Album 1,2010,Alternative,69,0.7,0.71,0.41,141.25,127588
+Song 88,Billie Eilish,Album 4,2003,R&B,82,0.63,0.53,0.26,86.94,132056
+Song 89,The Weeknd,Album 30,2007,Pop,71,0.96,0.47,0.39,172.59,205032
+Song 90,Ed Sheeran,Album 12,2006,Hip-Hop,81,0.51,0.95,0.64,102.1,134711
+Song 91,Ariana Grande,Album 29,2006,Dance,67,0.57,0.5,0.33,147.6,196904
+Song 92,Imagine Dragons,Album 27,2017,R&B,100,0.92,0.62,0.53,115.7,213969
+Song 93,Dua Lipa,Album 26,2014,Pop,46,0.89,0.83,0.75,123.07,218262
+Song 94,Ariana Grande,Album 10,2004,Pop,54,0.68,0.7,0.58,121.94,232901
+Song 95,BTS,Album 8,2013,Indie,83,0.81,0.77,0.23,120.25,158160
+Song 96,Billie Eilish,Album 2,2005,Rock,78,0.86,0.54,0.43,85.91,184014
+Song 97,BTS,Album 8,2008,R&B,52,0.93,0.65,0.43,90.97,259242
+Song 98,Drake,Album 29,2014,Rock,68,0.64,0.53,0.89,135.93,228016
+Song 99,The Weeknd,Album 19,2007,Alternative,81,0.49,0.64,0.26,152.09,268354
+Song 100,Drake,Album 3,2002,Dance,100,0.64,0.55,0.39,85.02,298729
